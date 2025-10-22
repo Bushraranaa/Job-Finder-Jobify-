@@ -1,0 +1,64 @@
+# ----------------------------
+# Node & Backend (Express + PostgreSQL)
+# ----------------------------
+
+# Dependencies
+node_modules/
+
+# Environment variables (important: contains DB password or JWT secret)
+.env
+.env.local
+.env.development.local
+.env.production.local
+
+# Build output or compiled code
+dist/
+build/
+
+# Log files
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+*.log
+
+# Cache and temporary files
+.cache/
+tmp/
+*.tmp
+
+# IDE / OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# PostgreSQL dump files (if you export database)
+*.sql
+*.dump
+
+# Optional: Lock files (you can ignore them if you don’t want to commit)
+# package-lock.json
+# yarn.lock
+
+# Coverage / Testing outputs
+coverage/
+
+# ----------------------------
+# React Frontend
+# ----------------------------
+
+# React build folder
+frontend/build/
+
+# Dependency folder inside frontend
+frontend/node_modules/
+
+# Environment files in frontend
+frontend/.env
+frontend/.env.local
+
+# Editor & cache
+frontend/.vscode/
+frontend/.idea/
+frontend/.DS_Store
